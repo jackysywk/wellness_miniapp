@@ -9,7 +9,7 @@
 
 雙擊 [`index.html`](index.html)，就會見到全部入口（包括「04 想唞一唞？」，直接跳去 `today.html#calm`）。
 
-![主頁](screenshots/01-home.jpg)
+![主頁](https://raw.github.com/jackysywk/wellness_miniapp/main/screenshots/01-home.jpg)
 
 ## 一日嘅節奏係點行
 
@@ -27,28 +27,28 @@
    - 想試其他？撳「仲有其他唞法 →」會去「想唞一唞？」，嗰度有上面三款，同埋六款「轉個念頭」微練習（見下面）。
 5. **再嚟／今日到呢度**：細細張「今日嘅紀錄」—— 做過幾多次、狀態由乜去乜、之後唞咗乜。**冇分數、冇連續日、冇排名。**
 
-![開日](screenshots/02-today-setup.jpg)
+![開日](https://raw.github.com/jackysywk/wellness_miniapp/main/screenshots/02-today-setup.jpg)
 
-![今日想做嘅](screenshots/12-today-list.jpg)
+![今日想做嘅](https://raw.github.com/jackysywk/wellness_miniapp/main/screenshots/12-today-list.jpg)
 
-![番茄鐘](screenshots/03-today-timer.jpg)
+![番茄鐘](https://raw.github.com/jackysywk/wellness_miniapp/main/screenshots/03-today-timer.jpg)
 
-![完咗，而家嘅我？](screenshots/04-today-checkin.jpg)
+![完咗，而家嘅我？](https://raw.github.com/jackysywk/wellness_miniapp/main/screenshots/04-today-checkin.jpg)
 
-![揀個唞法](screenshots/05-today-breakpick.jpg)
+![揀個唞法](https://raw.github.com/jackysywk/wellness_miniapp/main/screenshots/05-today-breakpick.jpg)
 
-![4-6 呼吸](screenshots/06-today-breath.jpg)
+![4-6 呼吸](https://raw.github.com/jackysywk/wellness_miniapp/main/screenshots/06-today-breath.jpg)
 
-![今日嘅紀錄](screenshots/07-today-summary.jpg)
+![今日嘅紀錄](https://raw.github.com/jackysywk/wellness_miniapp/main/screenshots/07-today-summary.jpg)
 
 中途 reload 會續返個鐘。切走個 tab，時間照計（佢係一個 timer）。完咗預設會好細聲「叮」一下，可以喺開日畫面閂咗佢。
 
 手機：
 
 <p>
-  <img src="screenshots/10-mobile-today.jpg" width="330" alt="手機：今日嘅節奏">
-  <img src="screenshots/11-mobile-timer.jpg" width="330" alt="手機：番茄鐘">
-  <img src="screenshots/15-mobile-calm.jpg" width="330" alt="手機：想唞一唞？">
+  <img src="https://raw.github.com/jackysywk/wellness_miniapp/main/screenshots/10-mobile-today.jpg" width="330" alt="手機：今日嘅節奏">
+  <img src="https://raw.github.com/jackysywk/wellness_miniapp/main/screenshots/11-mobile-timer.jpg" width="330" alt="手機：番茄鐘">
+  <img src="https://raw.github.com/jackysywk/wellness_miniapp/main/screenshots/15-mobile-calm.jpg" width="330" alt="手機：想唞一唞？">
 </p>
 
 ## 隨時唞一唞：轉個念頭
@@ -66,9 +66,9 @@
 
 每張卡都配有一個線條圖示。呢啲係「唞一唞」，唔係治療；唔舒服就停。由首頁入去嘅練習唔會寫入今日紀錄；由「想唞下先？」入去嘅，就會記做嗰次嘅唞法。練習入面可以撳「← 唔做喇」；`Esc` 都得。
 
-![想唞一唞？](screenshots/13-today-calm.jpg)
+![想唞一唞？](https://raw.github.com/jackysywk/wellness_miniapp/main/screenshots/13-today-calm.jpg)
 
-![祝福一句](screenshots/14-today-calmrun.jpg)
+![祝福一句](https://raw.github.com/jackysywk/wellness_miniapp/main/screenshots/14-today-calmrun.jpg)
 
 ## 想即刻唞一啖氣
 
@@ -76,13 +76,13 @@
 
 吸 4 秒、呼 6 秒，一共 6 個循環 —— 啱啱 60 秒。個圓圈會跟住節奏脹大、縮細；中間有「吸氣／呼氣」同秒數提示。可以暫停、隨時撳「我想停喇」。
 
-![一分鐘呼吸](screenshots/08-breathe.jpg)
+![一分鐘呼吸](https://raw.github.com/jackysywk/wellness_miniapp/main/screenshots/08-breathe.jpg)
 
 ### 5-4-3-2-1 落地練習
 
 5 樣睇到、4 樣聽到、3 樣摸到、2 樣聞到、1 樣嚐到。每一關有圓圈俾你撳住數；數唔齊都完全冇問題，撳「下一步」就得。
 
-![5-4-3-2-1 落地練習](screenshots/09-ground.jpg)
+![5-4-3-2-1 落地練習](https://raw.github.com/jackysywk/wellness_miniapp/main/screenshots/09-ground.jpg)
 
 ## 點樣開
 
